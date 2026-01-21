@@ -1,0 +1,11 @@
+# ambiente
+.venv/
+__pycache__/
+*.pyc
+
+# outputs gerados
+data/processed/
+models/
+
+# DVC cache
+.dvc/cache/
